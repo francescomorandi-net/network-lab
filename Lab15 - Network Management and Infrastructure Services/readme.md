@@ -5,7 +5,7 @@
 Implementation of a centralized network management and monitoring system using the SNMP protocol, integrating infrastructure services such as NTP for time synchronization and Syslog for log collection. 
 Implementation of the DNS service for name resolution.
 
-### Design Notes
+### Design Note
 The architecture centralizes NTP, Syslog, and SNMP services on a single server, while DNS is implemented on a dedicated server. This approach keeps the topology simple while separating name resolution from network management functions. In larger production environments, greater service distribution and redundancy should be considered.
 
 NTP – Time Synchronization: A hierarchical structure was implemented to demonstrate both direct and cascading synchronization. R1, R2, R3, and SWDIST synchronize directly with the central NTP server, while SW1 and SW2 use SWDIST, and SW4 uses R3 as their time source. Authentication using shared trusted keys was also configured where supported.
