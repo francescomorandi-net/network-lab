@@ -10,7 +10,7 @@ The architecture centralizes NTP, Syslog, and SNMP services on a single server, 
 
 NTP – Time Synchronization: A hierarchical structure was implemented to demonstrate both direct and cascading synchronization. R1, R2, R3, and SWDIST synchronize directly with the central NTP server, while SW1 and SW2 use SWDIST, and SW4 uses R3 as their time source. Authentication using shared trusted keys was also configured where supported.
 
-Syslog – Centralized Log Collection: All network devices send log messages to the central server, maintaining the default severity level (Informational, level 6, and more severe messages). The service timestamps log datetime msec command was also enabled to include NTP-synchronized dates and timestamps in log messages.
+Syslog – Centralized Log Collection: All network devices send log messages to the central server, maintaining the default severity level (Informational, level 6, and more severe messages). The service timestamps log datetime msec command was also enabled to include each device's local date and time in log messages, with device clocks synchronized across the network using NTP.
 
 SNMP – Network Monitoring and Remote Management: Network devices use a Read-Only community for centralized monitoring. Only SWDIST has an additional Read-Write community, used to verify SNMP SET operations by remotely changing the device hostname through the MIB Browser. SNMPv1 was used for testing due to limitations observed in Cisco Packet Tracer's simulation of SNMPv3.
 
