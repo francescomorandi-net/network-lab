@@ -25,25 +25,22 @@ Lab09 - OSPF Multi-Area Routing and Path Selection
 - Cisco Devices
 - Cisco IOS
 - IPv4
-- OSPF
-- Static Route
+- OSPFv2
+- NTP
+- SYSLOG
+- SNMP
+- DNS
 
-- Named Standard ACLs for NAT Classification
-  
 ## Verification
 - show running-config
 - show startup-config
-- show ip access-list
-- show ip interface
-- show ip nat translations
-- show ip nat statistics
-- show ip route
-- show standby brief
-- Tracert
-- Generate traffic across NAT boundary to verify translation (ping)
-
-![Lab 14 failover](Lab14_failover.svg)
-
+- show ntp Status
+- show ntp associations
+- show clock detail
+- show logging
+- Syslog Server: Verification of centralized log collection and timestamps.
+- SNMP MIB Browser: Verification of GET operations and remote device management trought SNMP SET.
+- Ping teststo internal device using hostnames to verify DNS resolution.
   
 ## Key Takeaways
 This lab highlighted the fundamental role of HSRP and other First-Hop Redundancy Protocols (FHRPs) in maintaining network connectivity when a default gateway becomes unavailable.
