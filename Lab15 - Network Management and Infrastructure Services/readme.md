@@ -40,7 +40,7 @@ Lab09 - OSPF Multi-Area Routing and Path Selection
 - show logging
 - Syslog Server: Verification of centralized log collection and timestamps.
 - SNMP MIB Browser: Verification of GET operations and remote device management trought SNMP SET.
-- Ping teststo internal device using hostnames to verify DNS resolution.
+- Ping tests to internal device using hostnames to verify DNS resolution.
   
 ## Key Takeaways
 ### Key Takeaways
