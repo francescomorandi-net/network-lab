@@ -25,12 +25,9 @@ Lab09 - OSPF Multi-Area Routing and Path Selection
 - Cisco Devices
 - Cisco IOS
 - IPv4
-- HSRP
 - OSPF
 - Static Route
-- Static NAT
-- Dynamic NAT
-- NAT Overload/PAT
+
 - Named Standard ACLs for NAT Classification
   
 ## Verification
