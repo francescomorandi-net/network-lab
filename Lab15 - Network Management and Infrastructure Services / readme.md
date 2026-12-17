@@ -17,7 +17,7 @@ SNMP – Network Monitoring and Remote Management: Network devices use a Read-On
 DNS – Name Resolution: The dedicated DNS server contains records mapping internal network device names to their respective IP addresses, enabling centralized name resolution.
 
 #### Prerequisites 
-Lab09 - IPv4 Address Translation - (NAT-PAT)
+Lab09 - OSPF Multi-Area Routing and Path Selection
 ## Topology
 ![Lab 14 Topology](Lab14_HSRP_First_Hop_Redundancy.png)
 
