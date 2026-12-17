@@ -43,12 +43,10 @@ Lab09 - OSPF Multi-Area Routing and Path Selection
 - Ping teststo internal device using hostnames to verify DNS resolution.
   
 ## Key Takeaways
-This lab highlighted the fundamental role of HSRP and other First-Hop Redundancy Protocols (FHRPs) in maintaining network connectivity when a default gateway becomes unavailable.
+### Key Takeaways
 
-It also demonstrated how network redundancy depends not only on individual protocols, but on their effective coordination. By combining HSRP, interface tracking, OSPF, and static routing, it was possible to define specific failover behaviors for different network failure scenarios.
+This lab demonstrated how NTP, Syslog, SNMP, and DNS support centralized network management and monitoring.
 
-A key takeaway was the ability to influence traffic paths through careful configuration of routing preferences, HSRP priorities, and tracking mechanisms, allowing the network to respond to failures according to the intended design.
+It also highlighted the importance of NTP synchronization and timestamps for clearer, more organized, and chronologically consistent Syslog messages.
 
-Testing single and multiple device failures was essential to validate the solution, identify potential weaknesses, and verify that alternative paths were actually used as expected.
-
-A more advanced implementation using IP SLA, combined with object tracking, could further improve failure detection by monitoring actual network reachability rather than relying primarily on interface status and routing information, enabling more precise failover decisions.
+Finally, it demonstrated the difference between SNMP Read-Only monitoring and Read-Write operations, as well as the limitations of Packet Tracer in simulating advanced SNMP features.
