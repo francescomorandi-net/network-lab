@@ -40,8 +40,6 @@ Lab15 - Network Management and Infrastructure Services
 
   
 ## Key Takeaways
-### Key Takeaways
-
 This lab demonstrated how NTP, Syslog, SNMP, and DNS support centralized network management and monitoring.
 
 It also highlighted the importance of NTP synchronization and timestamps for clearer, more organized, and chronologically consistent Syslog messages.
