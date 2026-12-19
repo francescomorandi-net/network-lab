@@ -39,7 +39,7 @@ Lab12 - Network Access Policies with ACLs
 ## Verification
 - show running-config
 - show startup-config
-- show ip access-list
+- show ip access-lists
 - show ip interface
 - show ip nat translations
 - show ip nat statistics
