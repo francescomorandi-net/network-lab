@@ -43,8 +43,6 @@ Lab09 - OSPF Multi-Area Routing and Path Selection
 - Ping tests to internal devices using hostnames to verify DNS resolution.
   
 ## Key Takeaways
-### Key Takeaways
-
 This lab demonstrated how NTP, Syslog, SNMP, and DNS support centralized network management and monitoring.
 
 It also highlighted the importance of NTP synchronization and timestamps for clearer, more organized, and chronologically consistent Syslog messages.
