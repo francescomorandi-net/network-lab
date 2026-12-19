@@ -19,7 +19,7 @@ DNS – Name Resolution: The dedicated DNS server contains records mapping inter
 #### Prerequisites 
 Lab09 - OSPF Multi-Area Routing and Path Selection
 ## Topology
-![Lab 16 Topology](Lab16_AAA,_RADIUS_and_IEEE_802.1X_Authenticationreadme.png)
+![Lab 16 Topology](Lab16_AAA,_RADIUS_and_IEEE_802.1X_Authentication.png)
 
 ## Technologies
 - Cisco Devices
