@@ -34,7 +34,7 @@ Lab12 - Network Access Policies with ACLs
 - Static NAT
 - Dynamic NAT
 - NAT Overload/PAT
-- Named Standard ACLs for NAT Classification
+- Named Standard ACLs for NAT Classification and filtering
   
 ## Verification
 - show running-config
