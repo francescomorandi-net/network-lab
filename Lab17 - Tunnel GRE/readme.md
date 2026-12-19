@@ -32,19 +32,25 @@ Lab13 - IPv4 Address Translation - (NAT-PAT)
 - Dynamic NAT
 - NAT Overload/PAT
 - Named Standard ACLs for NAT Classification
+- GRE (Generic Routing Encapsulation)
   
 ## Verification
 - show running-config
 - show startup-config
 - show ip access-list
 - show ip interface
+- show interfaces tunnel 1
 - show ip nat translations
 - show ip nat statistics
-- Generate traffic across NAT boundary to verify translation (ping)
-  
+- Verify end-to-end connectivity between the private networks of both sites using ping.
+- Verify that existing NAT/PAT configurations continue to operate correctly.
+- Verify that Server0 preserves its private IP address when communicating through the GRE tunnel.
+- Verify that PC4 cannot directly reach the WAN addresses 8.8.8.8 and 8.8.8.16, but can reach remote private hosts through GRE.
+- Verify GRE encapsulation using Cisco Packet Tracer Simulation Mode.
+
 ## Key Takeaways
-Static NAT provides a permanent one-to-one address mapping, Dynamic NAT assigns Inside Global addresses from a configured pool, while PAT allows multiple internal hosts to share a single public address.
+This lab demonstrates how GRE allows multiple private networks belonging to remote sites to communicate through a single logical tunnel, without requiring a dedicated connection for each subnet.
 
-NAT classification should be designed clearly and intentionally. In this lab, translation rules were kept non-overlapping to improve readability, predictability, troubleshooting, and maintainability.
+Integration with an existing NAT/PAT and ACL infrastructure provided a deeper understanding of the relationship between routing, address translation, and encapsulation, highlighting how the selected path and the point where security policies are applied affect packet processing.
 
-NAT and network access policies serve different purposes: NAT provides address translation, while ACLs determine which traffic is permitted or denied. The Restricted network therefore remains explicitly blocked by the existing access policy and is also excluded from NAT classification.
+Connectivity tests and packet analysis in Simulation Mode allowed direct observation of GRE operation and helped clarify the distinction between the original IP addresses and those used to transport traffic across the WAN.
