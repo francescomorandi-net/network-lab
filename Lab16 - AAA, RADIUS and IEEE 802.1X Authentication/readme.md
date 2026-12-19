@@ -17,7 +17,7 @@ To demonstrate access control functionality, PC3 was intentionally configured wi
 During configuration, multiple IP addresses associated with network device interfaces were registered as RADIUS clients on the server. This approach was adopted due to Cisco Packet Tracer limitations, which do not allow explicit selection of the source IP address used for RADIUS communication.
 
 #### Prerequisites 
-Lab09 - OSPF Multi-Area Routing and Path Selection
+Lab15 - Network Management and Infrastructure Services
 ## Topology
 ![Lab 16 Topology](Lab16_AAA,_RADIUS_and_IEEE_802.1X_Authentication.png)
 
