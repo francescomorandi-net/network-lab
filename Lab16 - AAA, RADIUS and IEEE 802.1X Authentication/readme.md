@@ -1,5 +1,5 @@
 
-# Lab15 - Network Management and Infrastructure Services
+# Lab16 - AAA, RADIUS and IEEE 802.1X Authenticationreadme
 
 ## Objective 
 Implementation of a centralized network management and monitoring system using the SNMP protocol, integrating infrastructure services such as NTP for time synchronization and Syslog for log collection. 
