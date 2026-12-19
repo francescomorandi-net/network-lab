@@ -6,21 +6,17 @@ Implementation of a GRE tunnel between two edge routers to enable communication 
 The tunnel allows original IP packets to be transported through GRE encapsulation while maintaining compatibility with the existing NAT/PAT configurations and ACL-based security policies.
 
 ### Design Note
-The topology builds upon Lab 12 – Network Access Policies with ACLs, preserving the previously implemented traffic policies while introducing IPv4 address translation on the Edge router.
+This lab was developed using the existing NAT/PAT demonstration infrastructure as a starting point, adding a second remote site with multiple private networks to simulate communication between two enterprise networks across a WAN.
 
-Three different translation mechanisms were implemented:
+The GRE tunnel was configured between the edge routers of the two sites, using the IP addresses of their respective WAN interfaces as tunnel endpoints. This configuration allows traffic from multiple private subnets to be transported through a single logical connection, without requiring a separate tunnel for each network.
 
-- Static NAT maps Server0 (192.168.30.2) to a dedicated public address, providing a permanent one-to-one translation and allowing the server to be addressed from the outside through its Inside Global address.
+Routing was configured to forward traffic destined for remote private networks through the GRE tunnel, while maintaining the normal WAN path for other destinations. This allows the existing NAT/PAT configurations to continue handling traffic toward the external network, while communications between the two sites preserve the original private IP addresses.
 
-- Dynamic NAT translates hosts belonging to the 192.168.20.0/24 Servers network using addresses dynamically allocated from a configured public address pool.
+This behavior was also observed with Server0, which already has a Static NAT translation mapping its private IP address to a dedicated external IP address. Despite this configuration, when Server0 communicates with the remote site's private networks through the GRE tunnel, its original private IP address is preserved inside the encapsulated packet, without being replaced by the external address associated with the static translation. This demonstrates how NAT configurations can coexist with inter-site communication that preserves private IP addressing.
 
-- PAT (NAT Overload) provides Internet translation for the 192.168.10.0/24 Users network, allowing multiple internal hosts to share the Edge router public address.
+Another particularly interesting aspect concerns the interaction between GRE and ACL-based security policies. Although PC4 cannot directly reach the WAN addresses 8.8.8.8 and 8.8.8.16 due to the configured restrictions, it can successfully communicate with hosts on the remote private networks through the GRE tunnel. This behavior demonstrates how encapsulation changes the outer IP information used for packet forwarding and filtering across the WAN.
 
-The 192.168.40.0/24 Restricted network is deliberately excluded from NAT classification, consistently with the Internet access restriction already implemented in Lab 12.
-
-NAT classification was intentionally designed to avoid unnecessary overlapping matches. Networks associated with Static NAT, Dynamic NAT, or restricted access are explicitly excluded from the PAT classification. This makes the intended translation behavior immediately identifiable and improves configuration readability, troubleshooting, and future maintenance.
-
-Descriptive ACL and NAT pool names are also used to make the relationship between traffic classification and translation policy easier to identify.
+Cisco Packet Tracer Simulation Mode was also used to directly observe GRE encapsulation, verifying that the original IP packet is preserved inside the new IP packet used for communication between the routers.
 
 #### Prerequisites 
 Lab13 - IPv4 Address Translation - (NAT-PAT)
