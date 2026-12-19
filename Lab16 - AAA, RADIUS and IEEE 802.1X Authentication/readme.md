@@ -34,13 +34,10 @@ Lab15 - Network Management and Infrastructure Services
 ## Verification
 - show running-config
 - show startup-config
-- show ntp Status
-- show ntp associations
-- show clock detail
-- show logging
-- Syslog Server: Verification of centralized log collection and timestamps.
-- SNMP MIB Browser: Verification of GET operations and remote device management throught SNMP SET.
-- Ping tests to internal devices using hostnames to verify DNS resolution.
+- Verify SSH access from endpoints to each network device using RADIUS authentication
+- Verify end-to-end connectivity using ping from all hosts, including PC3 with intentionally incorrect IEEE 802.1X credentials,
+   to confirm that unauthorized network access is denied
+
   
 ## Key Takeaways
 ### Key Takeaways
