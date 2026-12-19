@@ -1,8 +1,9 @@
 # Lab17 - Tunnel GRE
 
 ## Objective 
-Implement and verify different IPv4 address translation mechanisms on the network edge, integrating Static NAT, Dynamic NAT, and NAT OVERLOAD/PAT into the existing network access policies.
-The lab demonstrates how different internal networks can use different translation methods while maintaining clear and non-overlapping NAT classifications.
+Implementation of a GRE tunnel between two edge routers to enable communication between multiple private networks belonging to two remote sites across a WAN infrastructure.
+
+The tunnel allows original IP packets to be transported through GRE encapsulation while maintaining compatibility with the existing NAT/PAT configurations and ACL-based security policies.
 
 ### Design Note
 The topology builds upon Lab 12 – Network Access Policies with ACLs, preserving the previously implemented traffic policies while introducing IPv4 address translation on the Edge router.
@@ -22,7 +23,8 @@ NAT classification was intentionally designed to avoid unnecessary overlapping m
 Descriptive ACL and NAT pool names are also used to make the relationship between traffic classification and translation policy easier to identify.
 
 #### Prerequisites 
-Lab12 - Network Access Policies with ACLs
+Lab13 - IPv4 Address Translation - (NAT-PAT)
+
 ## Topology
 ![Lab 17 Topology](Lab17_Tunnel_GRE.png)
 
