@@ -40,8 +40,8 @@ Lab15 - Network Management and Infrastructure Services
 
   
 ## Key Takeaways
-This lab demonstrated how NTP, Syslog, SNMP, and DNS support centralized network management and monitoring.
+This lab highlights the importance of centralized authentication in managing enterprise network security, allowing access control through a single RADIUS server.
 
-It also highlighted the importance of NTP synchronization and timestamps for clearer, more organized, and chronologically consistent Syslog messages.
+The integration of AAA/RADIUS with SSH and IEEE 802.1X enabled the implementation of two distinct levels of access control: securing administrative access to network devices and authenticating endpoints on switch access ports.
 
-Finally, it demonstrated the difference between SNMP Read-Only monitoring and Read-Write operations, as well as the limitations of Packet Tracer in simulating advanced SNMP features.
+The verification tests demonstrated the correct operation of both mechanisms, showing how IEEE 802.1X authentication prevents devices without valid credentials from gaining normal network access.
