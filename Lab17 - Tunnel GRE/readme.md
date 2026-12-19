@@ -31,7 +31,7 @@ Lab13 - IPv4 Address Translation - (NAT-PAT)
 - Static NAT
 - Dynamic NAT
 - NAT Overload/PAT
-- Named Standard ACLs for NAT Classification
+- Named Standard ACLs for NAT Classification and filtering
 - GRE (Generic Routing Encapsulation)
   
 ## Verification
