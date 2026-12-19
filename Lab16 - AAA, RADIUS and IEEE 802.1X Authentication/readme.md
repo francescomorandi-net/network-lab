@@ -1,5 +1,5 @@
 
-# Lab16 - AAA, RADIUS and IEEE 802.1X Authenticationreadme
+# Lab16 - AAA, RADIUS and IEEE 802.1X Authentication
 
 ## Objective 
 Implementation of a centralized AAA authentication system using a RADIUS server to secure administrative SSH access to network devices, and implementation of IEEE 802.1X authentication on switch access ports to ensure that only successfully authenticated devices are granted network access.
