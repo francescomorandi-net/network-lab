@@ -37,7 +37,7 @@ Lab13 - IPv4 Address Translation - (NAT-PAT)
 ## Verification
 - show running-config
 - show startup-config
-- show ip access-list
+- show ip access-lists
 - show ip interface
 - show interfaces tunnel 1
 - show ip nat translations
