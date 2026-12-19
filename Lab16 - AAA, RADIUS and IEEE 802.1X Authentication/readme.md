@@ -25,10 +25,10 @@ Lab09 - OSPF Multi-Area Routing and Path Selection
 - Cisco IOS
 - IPv4
 - OSPFv2
-- NTP
-- Syslog
-- SNMP
-- DNS
+- AAA
+- RADIUS
+- Dot1X
+- SSH
 
 ## Verification
 - show running-config
