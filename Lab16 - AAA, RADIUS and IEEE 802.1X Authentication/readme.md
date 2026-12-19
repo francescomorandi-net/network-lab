@@ -28,7 +28,7 @@ Lab15 - Network Management and Infrastructure Services
 - OSPFv2
 - AAA
 - RADIUS
-- Dot1X
+- IIIE 802.1X
 - SSH
 
 ## Verification
