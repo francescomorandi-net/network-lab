@@ -24,7 +24,7 @@ Descriptive ACL and NAT pool names are also used to make the relationship betwee
 #### Prerequisites 
 Lab12 - Network Access Policies with ACLs
 ## Topology
-![Lab 13 Topology](Lab13_IPv4_Address_Translation_NAT_PAT.png)
+![Lab 17 Topology](Lab17_Tunnel_GRE.png)
 
 ## Technologies
 - Cisco Devices
