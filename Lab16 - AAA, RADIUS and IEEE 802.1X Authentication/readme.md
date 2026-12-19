@@ -5,15 +5,16 @@
 Implementation of a centralized AAA authentication system using a RADIUS server to secure administrative SSH access to network devices, and implementation of IEEE 802.1X authentication on switch access ports to ensure that only successfully authenticated devices are granted network access.
 
 ### Design Note
-The architecture centralizes NTP, Syslog, and SNMP services on a single server, while DNS is implemented on a dedicated server. This approach keeps the topology simple while separating name resolution from network management functions. In larger production environments, greater service distribution and redundancy should be considered.
 
-NTP – Time Synchronization: A hierarchical structure was implemented to demonstrate both direct and cascading synchronization. R1, R2, R3, and SWDIST synchronize directly with the central NTP server, while SW1 and SW2 use SWDIST, and SW4 uses R3 as their time source. Authentication using shared trusted keys was also configured where supported.
+This lab introduces a centralized authentication system based on AAA and RADIUS, integrated into the existing network infrastructure to secure both administrative access to network devices and endpoint connections to switch access ports.
 
-Syslog – Centralized Log Collection: All network devices send log messages to the central server, maintaining the default severity level (Informational, level 6, and more severe messages). The service timestamps log datetime msec command was also enabled to include each device's local date and time in log messages, with device clocks synchronized across the network using NTP.
+Administrative SSH authentication is handled by a centralized RADIUS server, avoiding exclusive reliance on local credentials configured on individual network devices.
 
-SNMP – Network Monitoring and Remote Management: Network devices use a Read-Only community for centralized monitoring. Only SWDIST has an additional Read-Write community, used to verify SNMP SET operations by remotely changing the device hostname through the MIB Browser. SNMPv1 was used for testing due to limitations observed in Cisco Packet Tracer's simulation of SNMPv3.
+IEEE 802.1X authentication is implemented on switch access ports. In this architecture, endpoints act as *supplicants*, switches act as *authenticators*, and the RADIUS server acts as the *authentication server*. Switches allow normal network traffic only after successful authentication.
 
-DNS – Name Resolution: The dedicated DNS server contains records mapping internal network device names to their respective IP addresses, enabling centralized name resolution.
+To demonstrate access control functionality, PC3 was intentionally configured with incorrect credentials. The device fails IEEE 802.1X authentication and cannot communicate through the controlled port, as demonstrated by unsuccessful ping tests.
+
+During configuration, multiple IP addresses associated with network device interfaces were registered as RADIUS clients on the server. This approach was adopted due to Cisco Packet Tracer limitations, which do not allow explicit selection of the source IP address used for RADIUS communication.
 
 #### Prerequisites 
 Lab09 - OSPF Multi-Area Routing and Path Selection
