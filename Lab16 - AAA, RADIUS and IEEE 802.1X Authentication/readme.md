@@ -2,8 +2,7 @@
 # Lab16 - AAA, RADIUS and IEEE 802.1X Authenticationreadme
 
 ## Objective 
-Implementation of a centralized network management and monitoring system using the SNMP protocol, integrating infrastructure services such as NTP for time synchronization and Syslog for log collection. 
-Implementation of the DNS service for name resolution.
+Implementation of a centralized AAA authentication system using a RADIUS server to secure administrative SSH access to network devices, and implementation of IEEE 802.1X authentication on switch access ports to ensure that only successfully authenticated devices are granted network access.
 
 ### Design Note
 The architecture centralizes NTP, Syslog, and SNMP services on a single server, while DNS is implemented on a dedicated server. This approach keeps the topology simple while separating name resolution from network management functions. In larger production environments, greater service distribution and redundancy should be considered.
