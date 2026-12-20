@@ -16,7 +16,7 @@ Configure IPv4 addressing on a Cisco router and connected hosts to establish bas
 ## Verification
 - show running-config
 - show startup-config
-- show ip interfaces brief
+- show ip interface brief
 - Show ip route
 - Verify end-to-end connectivity (ping)
 
